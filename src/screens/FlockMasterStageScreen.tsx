@@ -175,7 +175,6 @@ const FlockMasterStageScreen: React.FC = () => {
               placeholder="Enter volume"
             />
           </View>
-
           <View style={styles.field}>
             <Text style={styles.label}>INCEPTED_DATE</Text>
             <TextInput
